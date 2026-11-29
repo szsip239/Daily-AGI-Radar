@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:00:00.000Z",
+  "generated_at": "2026-11-30T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 6885,
-    "details.github": 1586,
-    "details.articles": 1097,
+    "search": 6897,
+    "details.github": 1594,
+    "details.articles": 1100,
     "details.news": 3792,
-    "briefings": 231,
+    "briefings": 232,
     "audio": 179
   },
   "latest": {
-    "github": "github:trustno1-coder/VIctory-NVIDIA",
-    "article": "article:2026-11-27-37b19fc2",
-    "news": "news:2026-11-29-95e05cc1",
-    "briefing": "briefing:2026-11-29",
+    "github": "github:twobirdsfly/Hentai-Park",
+    "article": "article:2026-11-28-6dd722ca",
+    "news": "news:2026-11-30-95e05cc1",
+    "briefing": "briefing:2026-11-30",
     "audio": "audio:2026-10-13"
   },
   "policy": {
