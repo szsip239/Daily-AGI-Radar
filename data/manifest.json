@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T00:00:00.000Z",
+  "generated_at": "2026-12-02T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 6937,
-    "details.github": 1601,
-    "details.articles": 1111,
-    "details.news": 3813,
-    "briefings": 233,
+    "search": 6986,
+    "details.github": 1621,
+    "details.articles": 1116,
+    "details.news": 3836,
+    "briefings": 234,
     "audio": 179
   },
   "latest": {
-    "github": "github:sol1560/Captae",
-    "article": "article:2026-11-30-5c5b557b",
-    "news": "news:2026-12-01-2c79cc83",
-    "briefing": "briefing:2026-12-01",
+    "github": "github:rowanbyte83/windows-volume-mixer",
+    "article": "article:2026-12-01-7ef5ea6f",
+    "news": "news:2026-12-02-2c79cc83",
+    "briefing": "briefing:2026-12-02",
     "audio": "audio:2026-10-13"
   },
   "policy": {
