@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T00:00:00.000Z",
+  "generated_at": "2026-12-03T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 6986,
-    "details.github": 1621,
+    "search": 7023,
+    "details.github": 1635,
     "details.articles": 1116,
-    "details.news": 3836,
-    "briefings": 234,
+    "details.news": 3858,
+    "briefings": 235,
     "audio": 179
   },
   "latest": {
-    "github": "github:rowanbyte83/windows-volume-mixer",
+    "github": "github:xeno646/windows-game-shader-injector",
     "article": "article:2026-12-01-7ef5ea6f",
-    "news": "news:2026-12-02-2c79cc83",
-    "briefing": "briefing:2026-12-02",
+    "news": "news:2026-12-03-e043278e",
+    "briefing": "briefing:2026-12-03",
     "audio": "audio:2026-10-13"
   },
   "policy": {
