@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T00:00:00.000Z",
+  "generated_at": "2026-12-04T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 7023,
-    "details.github": 1635,
-    "details.articles": 1116,
-    "details.news": 3858,
-    "briefings": 235,
+    "search": 7057,
+    "details.github": 1645,
+    "details.articles": 1118,
+    "details.news": 3879,
+    "briefings": 236,
     "audio": 179
   },
   "latest": {
-    "github": "github:xeno646/windows-game-shader-injector",
-    "article": "article:2026-12-01-7ef5ea6f",
-    "news": "news:2026-12-03-e043278e",
-    "briefing": "briefing:2026-12-03",
+    "github": "github:wrong-nebula/forma",
+    "article": "article:2026-12-02-9bca0eda",
+    "news": "news:2026-12-04-e043278e",
+    "briefing": "briefing:2026-12-04",
     "audio": "audio:2026-10-13"
   },
   "policy": {
