@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T00:00:00.000Z",
+  "generated_at": "2026-12-06T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 7092,
-    "details.github": 1654,
+    "search": 7097,
+    "details.github": 1658,
     "details.articles": 1122,
     "details.news": 3900,
-    "briefings": 237,
+    "briefings": 238,
     "audio": 179
   },
   "latest": {
-    "github": "github:ravindu644/Droidspaces-OSS",
+    "github": "github:tyr0nsur/Darner",
     "article": "article:2026-12-03-0882204b",
-    "news": "news:2026-12-05-e043278e",
-    "briefing": "briefing:2026-12-05",
+    "news": "news:2026-12-06-e043278e",
+    "briefing": "briefing:2026-12-06",
     "audio": "audio:2026-10-13"
   },
   "policy": {
