@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T00:00:00.000Z",
+  "generated_at": "2026-12-12T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 7265,
-    "details.github": 1710,
-    "details.articles": 1150,
-    "details.news": 3984,
-    "briefings": 242,
+    "search": 7303,
+    "details.github": 1722,
+    "details.articles": 1154,
+    "details.news": 4005,
+    "briefings": 243,
     "audio": 179
   },
   "latest": {
-    "github": "github:tiann/iDroid",
-    "article": "article:2026-12-09-0cee4a74",
-    "news": "news:2026-12-11-9820f100",
-    "briefing": "briefing:2026-12-11",
+    "github": "github:weave-os/router",
+    "article": "article:2026-12-10-7f387b11",
+    "news": "news:2026-12-12-9820f100",
+    "briefing": "briefing:2026-12-12",
     "audio": "audio:2026-10-13"
   },
   "policy": {
