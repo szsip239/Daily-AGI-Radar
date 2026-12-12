@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T00:00:00.000Z",
+  "generated_at": "2026-12-13T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 7303,
-    "details.github": 1722,
-    "details.articles": 1154,
+    "search": 7311,
+    "details.github": 1725,
+    "details.articles": 1158,
     "details.news": 4005,
-    "briefings": 243,
+    "briefings": 244,
     "audio": 179
   },
   "latest": {
-    "github": "github:weave-os/router",
-    "article": "article:2026-12-10-7f387b11",
-    "news": "news:2026-12-12-9820f100",
-    "briefing": "briefing:2026-12-12",
+    "github": "github:anshpay/simbox",
+    "article": "article:2026-12-11-4ef10710",
+    "news": "news:2026-12-13-9820f100",
+    "briefing": "briefing:2026-12-13",
     "audio": "audio:2026-10-13"
   },
   "policy": {
