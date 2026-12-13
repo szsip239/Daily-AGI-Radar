@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:00:00.000Z",
+  "generated_at": "2026-12-14T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 7311,
-    "details.github": 1725,
-    "details.articles": 1158,
+    "search": 7321,
+    "details.github": 1731,
+    "details.articles": 1161,
     "details.news": 4005,
-    "briefings": 244,
+    "briefings": 245,
     "audio": 179
   },
   "latest": {
-    "github": "github:anshpay/simbox",
-    "article": "article:2026-12-11-4ef10710",
-    "news": "news:2026-12-13-9820f100",
-    "briefing": "briefing:2026-12-13",
+    "github": "github:heardlabs/heard",
+    "article": "article:2026-12-12-bc13ade6",
+    "news": "news:2026-12-14-9820f100",
+    "briefing": "briefing:2026-12-14",
     "audio": "audio:2026-10-13"
   },
   "policy": {
