@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T00:00:00.000Z",
+  "generated_at": "2026-12-16T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 7357,
-    "details.github": 1737,
+    "search": 7383,
+    "details.github": 1741,
     "details.articles": 1169,
-    "details.news": 4026,
-    "briefings": 246,
+    "details.news": 4047,
+    "briefings": 247,
     "audio": 179
   },
   "latest": {
-    "github": "github:rokartur/rscode",
+    "github": "github:walidboulanouar/freefall",
     "article": "article:2026-12-14-58c7daae",
-    "news": "news:2026-12-15-9820f100",
-    "briefing": "briefing:2026-12-15",
+    "news": "news:2026-12-16-9820f100",
+    "briefing": "briefing:2026-12-16",
     "audio": "audio:2026-10-13"
   },
   "policy": {
