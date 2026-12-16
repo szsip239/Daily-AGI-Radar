@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T00:00:00.000Z",
+  "generated_at": "2026-12-17T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 7383,
-    "details.github": 1741,
-    "details.articles": 1169,
-    "details.news": 4047,
-    "briefings": 247,
+    "search": 7418,
+    "details.github": 1749,
+    "details.articles": 1174,
+    "details.news": 4068,
+    "briefings": 248,
     "audio": 179
   },
   "latest": {
-    "github": "github:walidboulanouar/freefall",
-    "article": "article:2026-12-14-58c7daae",
-    "news": "news:2026-12-16-9820f100",
-    "briefing": "briefing:2026-12-16",
+    "github": "github:vllm-project/vllm-ascend",
+    "article": "article:2026-12-15-d2d90832",
+    "news": "news:2026-12-17-9820f100",
+    "briefing": "briefing:2026-12-17",
     "audio": "audio:2026-10-13"
   },
   "policy": {
