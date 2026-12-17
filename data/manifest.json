@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T00:00:00.000Z",
+  "generated_at": "2026-12-18T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 7418,
-    "details.github": 1749,
-    "details.articles": 1174,
-    "details.news": 4068,
-    "briefings": 248,
+    "search": 7452,
+    "details.github": 1756,
+    "details.articles": 1179,
+    "details.news": 4089,
+    "briefings": 249,
     "audio": 179
   },
   "latest": {
-    "github": "github:vllm-project/vllm-ascend",
-    "article": "article:2026-12-15-d2d90832",
-    "news": "news:2026-12-17-9820f100",
-    "briefing": "briefing:2026-12-17",
+    "github": "github:zju3dv/INTACT-JEPA",
+    "article": "article:2026-12-16-76a2f265",
+    "news": "news:2026-12-18-9820f100",
+    "briefing": "briefing:2026-12-18",
     "audio": "audio:2026-10-13"
   },
   "policy": {
