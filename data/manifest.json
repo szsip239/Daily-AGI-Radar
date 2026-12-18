@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T00:00:00.000Z",
+  "generated_at": "2026-12-19T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 7452,
-    "details.github": 1756,
-    "details.articles": 1179,
-    "details.news": 4089,
-    "briefings": 249,
+    "search": 7493,
+    "details.github": 1767,
+    "details.articles": 1187,
+    "details.news": 4110,
+    "briefings": 250,
     "audio": 179
   },
   "latest": {
-    "github": "github:zju3dv/INTACT-JEPA",
-    "article": "article:2026-12-16-76a2f265",
-    "news": "news:2026-12-18-9820f100",
-    "briefing": "briefing:2026-12-18",
+    "github": "github:zlab-princeton-internal/writing-guide",
+    "article": "article:2026-12-18-6a6c0bb2",
+    "news": "news:2026-12-19-9820f100",
+    "briefing": "briefing:2026-12-19",
     "audio": "audio:2026-10-13"
   },
   "policy": {
