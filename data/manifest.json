@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T00:00:00.000Z",
+  "generated_at": "2026-12-20T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 7493,
-    "details.github": 1767,
+    "search": 7506,
+    "details.github": 1779,
     "details.articles": 1187,
     "details.news": 4110,
-    "briefings": 250,
+    "briefings": 251,
     "audio": 179
   },
   "latest": {
-    "github": "github:zlab-princeton-internal/writing-guide",
+    "github": "github:sickn33/agentic-awesome-skills",
     "article": "article:2026-12-18-6a6c0bb2",
-    "news": "news:2026-12-19-9820f100",
-    "briefing": "briefing:2026-12-19",
+    "news": "news:2026-12-20-9820f100",
+    "briefing": "briefing:2026-12-20",
     "audio": "audio:2026-10-13"
   },
   "policy": {
