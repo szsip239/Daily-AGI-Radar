@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T00:00:00.000Z",
+  "generated_at": "2026-12-21T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 7506,
-    "details.github": 1779,
-    "details.articles": 1187,
+    "search": 7518,
+    "details.github": 1784,
+    "details.articles": 1193,
     "details.news": 4110,
-    "briefings": 251,
+    "briefings": 252,
     "audio": 179
   },
   "latest": {
-    "github": "github:sickn33/agentic-awesome-skills",
-    "article": "article:2026-12-18-6a6c0bb2",
-    "news": "news:2026-12-20-9820f100",
-    "briefing": "briefing:2026-12-20",
+    "github": "github:the-shop/mitnc",
+    "article": "article:2026-12-19-adf9ed1b",
+    "news": "news:2026-12-21-9820f100",
+    "briefing": "briefing:2026-12-21",
     "audio": "audio:2026-10-13"
   },
   "policy": {
