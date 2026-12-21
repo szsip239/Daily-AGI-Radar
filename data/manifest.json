@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T00:00:00.000Z",
+  "generated_at": "2026-12-22T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 7518,
-    "details.github": 1784,
-    "details.articles": 1193,
-    "details.news": 4110,
-    "briefings": 252,
+    "search": 7558,
+    "details.github": 1799,
+    "details.articles": 1196,
+    "details.news": 4131,
+    "briefings": 253,
     "audio": 179
   },
   "latest": {
-    "github": "github:the-shop/mitnc",
-    "article": "article:2026-12-19-adf9ed1b",
-    "news": "news:2026-12-21-9820f100",
-    "briefing": "briefing:2026-12-21",
+    "github": "github:waychefprize/lossless-scaling",
+    "article": "article:2026-12-20-6788f8fe",
+    "news": "news:2026-12-22-9820f100",
+    "briefing": "briefing:2026-12-22",
     "audio": "audio:2026-10-13"
   },
   "policy": {
