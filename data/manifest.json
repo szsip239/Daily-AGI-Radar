@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T00:00:00.000Z",
+  "generated_at": "2026-12-24T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 7591,
-    "details.github": 1805,
-    "details.articles": 1201,
-    "details.news": 4152,
-    "briefings": 254,
+    "search": 7608,
+    "details.github": 1806,
+    "details.articles": 1207,
+    "details.news": 4161,
+    "briefings": 255,
     "audio": 179
   },
   "latest": {
-    "github": "github:twbs/bootstrap",
-    "article": "article:2026-12-21-6799cfa0",
-    "news": "news:2026-12-23-9820f100",
-    "briefing": "briefing:2026-12-23",
+    "github": "github:HuhDept/WinRust",
+    "article": "article:2026-12-23-faff87e2",
+    "news": "news:2026-12-24-9820f100",
+    "briefing": "briefing:2026-12-24",
     "audio": "audio:2026-10-13"
   },
   "policy": {
