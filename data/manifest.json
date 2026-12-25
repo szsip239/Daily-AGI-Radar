@@ -29,17 +29,17 @@
     }
   },
   "counts": {
-    "search": 7644,
-    "details.github": 1817,
-    "details.articles": 1210,
-    "details.news": 4182,
+    "search": 7675,
+    "details.github": 1822,
+    "details.articles": 1215,
+    "details.news": 4203,
     "briefings": 256,
     "audio": 179
   },
   "latest": {
-    "github": "github:x119/OpenIHU",
-    "article": "article:2026-12-23-faff87e2",
-    "news": "news:2026-12-25-9820f100",
+    "github": "github:yetone/alma",
+    "article": "article:2026-12-24-aa02d68a",
+    "news": "news:2026-12-25-e163003c",
     "briefing": "briefing:2026-12-25",
     "audio": "audio:2026-10-13"
   },
