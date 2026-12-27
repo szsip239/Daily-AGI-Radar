@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T00:00:00.000Z",
+  "generated_at": "2026-12-27T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 7675,
-    "details.github": 1822,
-    "details.articles": 1215,
+    "search": 7694,
+    "details.github": 1838,
+    "details.articles": 1217,
     "details.news": 4203,
-    "briefings": 256,
+    "briefings": 257,
     "audio": 179
   },
   "latest": {
-    "github": "github:yetone/alma",
-    "article": "article:2026-12-24-aa02d68a",
-    "news": "news:2026-12-25-e163003c",
-    "briefing": "briefing:2026-12-25",
+    "github": "github:xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "article": "article:2026-12-25-81b02d69",
+    "news": "news:2026-12-27-9820f100",
+    "briefing": "briefing:2026-12-27",
     "audio": "audio:2026-10-13"
   },
   "policy": {
