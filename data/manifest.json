@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T00:00:00.000Z",
+  "generated_at": "2026-12-29T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 7737,
-    "details.github": 1853,
-    "details.articles": 1223,
-    "details.news": 4224,
-    "briefings": 258,
+    "search": 7778,
+    "details.github": 1867,
+    "details.articles": 1228,
+    "details.news": 4245,
+    "briefings": 259,
     "audio": 179
   },
   "latest": {
-    "github": "github:xirtus/Mapsynth",
-    "article": "article:2026-12-27-79c37fcf",
-    "news": "news:2026-12-28-edc53538",
-    "briefing": "briefing:2026-12-28",
+    "github": "github:zhinea/tinydroid",
+    "article": "article:2026-12-28-70fc2d22",
+    "news": "news:2026-12-29-7022d678",
+    "briefing": "briefing:2026-12-29",
     "audio": "audio:2026-10-13"
   },
   "policy": {
