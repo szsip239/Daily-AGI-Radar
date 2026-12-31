@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T00:00:00.000Z",
+  "generated_at": "2026-12-31T00:00:00.000Z",
   "repository": "https://github.com/szsip239/Daily-AGI-Radar",
   "feeds": {
     "search": {
@@ -29,18 +29,18 @@
     }
   },
   "counts": {
-    "search": 7804,
-    "details.github": 1871,
-    "details.articles": 1230,
-    "details.news": 4264,
-    "briefings": 260,
+    "search": 7835,
+    "details.github": 1878,
+    "details.articles": 1232,
+    "details.news": 4285,
+    "briefings": 261,
     "audio": 179
   },
   "latest": {
-    "github": "github:zuhairhalawa/AdvisoryGuard",
-    "article": "article:2026-12-29-30f4ab0f",
-    "news": "news:2026-12-30-cb7d275e",
-    "briefing": "briefing:2026-12-30",
+    "github": "github:poteto/noodle",
+    "article": "article:2026-12-30-ad6fbf29",
+    "news": "news:2026-12-31-d3787538",
+    "briefing": "briefing:2026-12-31",
     "audio": "audio:2026-10-13"
   },
   "policy": {
